@@ -1,0 +1,12 @@
+{
+  "name": "model-picker-marketplace",
+  "description": "model-picker 서브에이전트 배포용 마켓플레이스",
+  "owner": { "name": "Hira7388" },
+  "plugins": [
+    {
+      "name": "model-picker",
+      "source": "./",
+      "description": "CV/OCR/NLP 모델을 공식 문서와 모델 카드로 비교해 추천하는 서브에이전트"
+    }
+  ]
+}

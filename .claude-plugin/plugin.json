@@ -1,0 +1,6 @@
+{
+  "name": "model-picker",
+  "version": "1.0.0",
+  "description": "CV/OCR/NLP 모델을 공식 문서와 모델 카드로 비교해 추천하는 서브에이전트",
+  "author": { "name": "Hira7388" }
+}
